@@ -42,7 +42,7 @@ alias tree='tree -C' # add coloration to tree command
 alias grep='grep --color=auto'
 alias poweradapter='system_profiler SPPowerDataType | rg -i "Wattage"' # see wattage of attached charger on macbook
 alias clang++="clang++ -std=c++20"
-alias bat='bat --style plain --pager never'
+alias bat='bat -pp' # '-pp' stands for '--style=plain --paging=never'
 
 # ---- PLUGINS ----
 source /opt/homebrew/share/zsh-autosuggestions/zsh-autosuggestions.zsh
